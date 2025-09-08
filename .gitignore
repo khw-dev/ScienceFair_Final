@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.pyo
+*.pyd
+*.pyc
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Virtual Environments
+.venv/
+venv/
+
+# PDF/Results
+*.pdf
+
+# Logs
+*.log
+
+# UV lock
+uv.lock
+
+# Poster images
+*.png
+
+# Misc
+*.swp
+*.bak
+
+# Test outputs
+result*.pdf
+sample*.pdf

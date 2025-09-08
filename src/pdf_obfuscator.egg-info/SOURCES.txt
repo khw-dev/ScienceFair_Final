@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+src/pdf_obfuscator.egg-info/PKG-INFO
+src/pdf_obfuscator.egg-info/SOURCES.txt
+src/pdf_obfuscator.egg-info/dependency_links.txt
+src/pdf_obfuscator.egg-info/requires.txt
+src/pdf_obfuscator.egg-info/top_level.txt

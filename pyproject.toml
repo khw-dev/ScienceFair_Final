@@ -1,0 +1,37 @@
+[project]
+name = "pdf-obfuscator"
+version = "0.1.0"
+description = "PDF Obfuscation and Evaluation (educational/research use only)"
+readme = "README.md"
+requires-python = ">=3.13"
+authors = [
+  { name = "PDFC Team" }
+]
+dependencies = [
+  # Core dependencies (install with: uv pip install -e .)
+  "numpy>=1.26",
+  "pillow>=10.2",
+  "pymupdf>=1.24",
+  "rapidfuzz>=3.7",
+  "transformers>=4.42",
+  "torch>=2.8.0",
+  # Optional composition/ocr
+  "reportlab>=4.1",
+  "easyocr>=1.7",
+  "pytesseract>=0.3",
+  "scikit-image>=0.25.2",
+  "matplotlib>=3.10.5",
+  "seaborn>=0.13.2",
+]
+
+[project.urls]
+Homepage = "https://example.com"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["*"]
+

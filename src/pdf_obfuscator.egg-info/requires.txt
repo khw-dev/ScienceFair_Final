@@ -1,0 +1,12 @@
+numpy>=1.26
+pillow>=10.2
+pymupdf>=1.24
+rapidfuzz>=3.7
+transformers>=4.42
+torch>=2.8.0
+reportlab>=4.1
+easyocr>=1.7
+pytesseract>=0.3
+scikit-image>=0.25.2
+matplotlib>=3.10.5
+seaborn>=0.13.2
